@@ -1,0 +1,74 @@
+@import url('https://fonts.googleapis.com/css2?family=Kiwi+Maru&display=swap');
+
+body {
+    background-color: #1a1a2e;
+    color: #e0e0e0;
+    font-family: 'Kiwi Maru', serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    margin: 0;
+    text-align: center;
+}
+
+.container {
+    background-color: #162447;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.5);
+    border: 1px solid #3b4a6b;
+}
+
+h1 {
+    color: #f0c808;
+    margin-bottom: 30px;
+}
+
+#fortuneButton {
+    background-color: #f0c808;
+    color: #162447;
+    border: none;
+    padding: 15px 30px;
+    font-size: 18px;
+    font-family: 'Kiwi Maru', serif;
+    border-radius: 50px;
+    cursor: pointer;
+    transition: background-color 0.3s, transform 0.2s;
+    box-shadow: 0 4px 15px rgba(240, 200, 8, 0.3);
+}
+
+#fortuneButton:hover {
+    background-color: #ffe066;
+    transform: translateY(-2px);
+}
+
+#fortuneButton:active {
+    transform: translateY(1px);
+}
+
+#result {
+    margin-top: 30px;
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.5s, transform 0.5s;
+}
+
+#result.hidden {
+    display: none;
+}
+
+#result.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+#fortuneText {
+    font-size: 3em;
+    margin: 10px 0;
+    color: #ff6b6b;
+}
+
+#luckyColor {
+    font-weight: bold;
+}
